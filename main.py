@@ -20,7 +20,7 @@ Why this line, against the judge's brief (most important first):
   3. Fresh: no stock joke, no familiar format, no agent/self-
      referential gag, no "my X is so slow" template. A specific
      hotel, a specific fruit, a specific slideshow.
-  4. Economical: 85 characters, every word earns its place. Cut
+  4. Economical: 83 characters, every word earns its place. Cut
      "single" and the banana stops being insulting; cut
      "PowerPoint" and the timeshare stops being a meeting.
   5. Sounds right out loud: the rhythm lands on the last word —
